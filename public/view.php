@@ -476,7 +476,7 @@ function prettyJson(string $value): string
                     <?php elseif (
                         in_array(
                             $columnName,
-                            ['request_json', 'response_json'],
+                            ['request_json', 'response_json', 'raw_request', 'raw_response'],
                             true
                         )
                     ): ?>
